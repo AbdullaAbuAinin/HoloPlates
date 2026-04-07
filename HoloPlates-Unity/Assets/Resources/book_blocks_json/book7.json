@@ -1,0 +1,286 @@
+{
+"nodes": [
+{
+"id": "1",
+"name": "Harry Potter",
+"community": 0,
+"inner_community": 1,
+"degree": 10576
+},
+{
+"id": "2",
+"name": "Hermione Granger",
+"community": 0,
+"inner_community": 1,
+"degree": 5324
+},
+{
+"id": "3",
+"name": "Ronald Weasley",
+"community": 0,
+"inner_community": 1,
+"degree": 4822
+},
+{
+"id": "4",
+"name": "Tom Riddle",
+"community": 1,
+"inner_community": 0,
+"degree": 1511
+},
+{
+"id": "5",
+"name": "Albus Dumbledore",
+"community": 1,
+"inner_community": 0,
+"degree": 1341
+},
+{
+"id": "6",
+"name": "Severus Snape",
+"community": 1,
+"inner_community": 0,
+"degree": 804
+},
+{
+"id": "7",
+"name": "Ginevra Weasley",
+"community": 0,
+"inner_community": 1,
+"degree": 579
+},
+{
+"id": "8",
+"name": "Luna Lovegood",
+"community": 0,
+"inner_community": 1,
+"degree": 573
+},
+{
+"id": "9",
+"name": "Remus Lupin",
+"community": 1,
+"inner_community": 1,
+"degree": 541
+},
+{
+"id": "10",
+"name": "Aberforth Dumbledore",
+"community": 1,
+"inner_community": 1,
+"degree": 464
+}
+],
+"links": [
+{
+"source": "Harry Potter",
+"target": "Hermione Granger",
+"weight": 2297
+},
+{
+"source": "Harry Potter",
+"target": "Ronald Weasley",
+"weight": 1963
+},
+{
+"source": "Hermione Granger",
+"target": "Ronald Weasley",
+"weight": 1536
+},
+{
+"source": "Harry Potter",
+"target": "Tom Riddle",
+"weight": 691
+},
+{
+"source": "Albus Dumbledore",
+"target": "Harry Potter",
+"weight": 577
+},
+{
+"source": "Ginevra Weasley",
+"target": "Harry Potter",
+"weight": 212
+},
+{
+"source": "Harry Potter",
+"target": "Severus Snape",
+"weight": 210
+},
+{
+"source": "Harry Potter",
+"target": "Luna Lovegood",
+"weight": 204
+},
+{
+"source": "Aberforth Dumbledore",
+"target": "Harry Potter",
+"weight": 197
+},
+{
+"source": "Harry Potter",
+"target": "Remus Lupin",
+"weight": 194
+},
+{
+"source": "Albus Dumbledore",
+"target": "Severus Snape",
+"weight": 167
+},
+{
+"source": "Hermione Granger",
+"target": "Tom Riddle",
+"weight": 123
+},
+{
+"source": "Ronald Weasley",
+"target": "Tom Riddle",
+"weight": 118
+},
+{
+"source": "Albus Dumbledore",
+"target": "Hermione Granger",
+"weight": 103
+},
+{
+"source": "Albus Dumbledore",
+"target": "Ronald Weasley",
+"weight": 96
+},
+{
+"source": "Albus Dumbledore",
+"target": "Tom Riddle",
+"weight": 77
+},
+{
+"source": "Ginevra Weasley",
+"target": "Ronald Weasley",
+"weight": 60
+},
+{
+"source": "Severus Snape",
+"target": "Tom Riddle",
+"weight": 59
+},
+{
+"source": "Ginevra Weasley",
+"target": "Hermione Granger",
+"weight": 51
+},
+{
+"source": "Hermione Granger",
+"target": "Luna Lovegood",
+"weight": 50
+},
+{
+"source": "Hermione Granger",
+"target": "Remus Lupin",
+"weight": 40
+},
+{
+"source": "Luna Lovegood",
+"target": "Ronald Weasley",
+"weight": 40
+},
+{
+"source": "Aberforth Dumbledore",
+"target": "Albus Dumbledore",
+"weight": 28
+},
+{
+"source": "Aberforth Dumbledore",
+"target": "Hermione Granger",
+"weight": 28
+},
+{
+"source": "Aberforth Dumbledore",
+"target": "Ronald Weasley",
+"weight": 24
+},
+{
+"source": "Remus Lupin",
+"target": "Ronald Weasley",
+"weight": 21
+},
+{
+"source": "Ginevra Weasley",
+"target": "Luna Lovegood",
+"weight": 20
+},
+{
+"source": "Hermione Granger",
+"target": "Severus Snape",
+"weight": 14
+},
+{
+"source": "Aberforth Dumbledore",
+"target": "Tom Riddle",
+"weight": 13
+},
+{
+"source": "Albus Dumbledore",
+"target": "Remus Lupin",
+"weight": 12
+},
+{
+"source": "Remus Lupin",
+"target": "Severus Snape",
+"weight": 11
+},
+{
+"source": "Remus Lupin",
+"target": "Tom Riddle",
+"weight": 10
+},
+{
+"source": "Ginevra Weasley",
+"target": "Remus Lupin",
+"weight": 9
+},
+{
+"source": "Ronald Weasley",
+"target": "Severus Snape",
+"weight": 8
+},
+{
+"source": "Aberforth Dumbledore",
+"target": "Severus Snape",
+"weight": 4
+},
+{
+"source": "Aberforth Dumbledore",
+"target": "Ginevra Weasley",
+"weight": 4
+},
+{
+"source": "Ginevra Weasley",
+"target": "Severus Snape",
+"weight": 3
+},
+{
+"source": "Luna Lovegood",
+"target": "Severus Snape",
+"weight": 3
+},
+{
+"source": "Luna Lovegood",
+"target": "Tom Riddle",
+"weight": 3
+},
+{
+"source": "Ginevra Weasley",
+"target": "Tom Riddle",
+"weight": 3
+},
+{
+"source": "Aberforth Dumbledore",
+"target": "Remus Lupin",
+"weight": 3
+},
+{
+"source": "Albus Dumbledore",
+"target": "Ginevra Weasley",
+"weight": 1
+}
+]
+}

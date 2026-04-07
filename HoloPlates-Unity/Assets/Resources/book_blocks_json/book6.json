@@ -1,0 +1,301 @@
+{
+"nodes": [
+{
+"id": "1",
+"name": "Harry Potter",
+"community": 0,
+"inner_community": 0,
+"degree": 8938
+},
+{
+"id": "2",
+"name": "Ronald Weasley",
+"community": 0,
+"inner_community": 1,
+"degree": 3389
+},
+{
+"id": "3",
+"name": "Albus Dumbledore",
+"community": 1,
+"inner_community": 0,
+"degree": 3189
+},
+{
+"id": "4",
+"name": "Hermione Granger",
+"community": 0,
+"inner_community": 1,
+"degree": 2822
+},
+{
+"id": "5",
+"name": "Draco Malfoy",
+"community": 4,
+"inner_community": 0,
+"degree": 1359
+},
+{
+"id": "6",
+"name": "Horace Slughorn",
+"community": 1,
+"inner_community": 0,
+"degree": 1350
+},
+{
+"id": "7",
+"name": "Tom Riddle",
+"community": 1,
+"inner_community": 0,
+"degree": 1262
+},
+{
+"id": "8",
+"name": "Severus Snape",
+"community": 1,
+"inner_community": 0,
+"degree": 1146
+},
+{
+"id": "9",
+"name": "Ginevra Weasley",
+"community": 0,
+"inner_community": 1,
+"degree": 1076
+},
+{
+"id": "10",
+"name": "Rubeus Hagrid",
+"community": 0,
+"inner_community": 0,
+"degree": 757
+}
+],
+"links": [
+{
+"source": "Albus Dumbledore",
+"target": "Harry Potter",
+"weight": 1493
+},
+{
+"source": "Harry Potter",
+"target": "Ronald Weasley",
+"weight": 1290
+},
+{
+"source": "Harry Potter",
+"target": "Hermione Granger",
+"weight": 1074
+},
+{
+"source": "Hermione Granger",
+"target": "Ronald Weasley",
+"weight": 742
+},
+{
+"source": "Harry Potter",
+"target": "Horace Slughorn",
+"weight": 518
+},
+{
+"source": "Draco Malfoy",
+"target": "Harry Potter",
+"weight": 432
+},
+{
+"source": "Albus Dumbledore",
+"target": "Tom Riddle",
+"weight": 425
+},
+{
+"source": "Harry Potter",
+"target": "Severus Snape",
+"weight": 411
+},
+{
+"source": "Harry Potter",
+"target": "Tom Riddle",
+"weight": 337
+},
+{
+"source": "Ginevra Weasley",
+"target": "Harry Potter",
+"weight": 337
+},
+{
+"source": "Harry Potter",
+"target": "Rubeus Hagrid",
+"weight": 291
+},
+{
+"source": "Albus Dumbledore",
+"target": "Draco Malfoy",
+"weight": 184
+},
+{
+"source": "Ginevra Weasley",
+"target": "Ronald Weasley",
+"weight": 175
+},
+{
+"source": "Albus Dumbledore",
+"target": "Severus Snape",
+"weight": 174
+},
+{
+"source": "Draco Malfoy",
+"target": "Severus Snape",
+"weight": 143
+},
+{
+"source": "Albus Dumbledore",
+"target": "Horace Slughorn",
+"weight": 119
+},
+{
+"source": "Ginevra Weasley",
+"target": "Hermione Granger",
+"weight": 109
+},
+{
+"source": "Horace Slughorn",
+"target": "Ronald Weasley",
+"weight": 94
+},
+{
+"source": "Hermione Granger",
+"target": "Rubeus Hagrid",
+"weight": 91
+},
+{
+"source": "Ronald Weasley",
+"target": "Rubeus Hagrid",
+"weight": 85
+},
+{
+"source": "Hermione Granger",
+"target": "Horace Slughorn",
+"weight": 85
+},
+{
+"source": "Draco Malfoy",
+"target": "Ronald Weasley",
+"weight": 80
+},
+{
+"source": "Albus Dumbledore",
+"target": "Hermione Granger",
+"weight": 72
+},
+{
+"source": "Horace Slughorn",
+"target": "Tom Riddle",
+"weight": 70
+},
+{
+"source": "Albus Dumbledore",
+"target": "Ronald Weasley",
+"weight": 68
+},
+{
+"source": "Draco Malfoy",
+"target": "Horace Slughorn",
+"weight": 56
+},
+{
+"source": "Draco Malfoy",
+"target": "Hermione Granger",
+"weight": 54
+},
+{
+"source": "Ronald Weasley",
+"target": "Severus Snape",
+"weight": 53
+},
+{
+"source": "Albus Dumbledore",
+"target": "Rubeus Hagrid",
+"weight": 41
+},
+{
+"source": "Horace Slughorn",
+"target": "Rubeus Hagrid",
+"weight": 40
+},
+{
+"source": "Ginevra Weasley",
+"target": "Horace Slughorn",
+"weight": 33
+},
+{
+"source": "Hermione Granger",
+"target": "Severus Snape",
+"weight": 32
+},
+{
+"source": "Rubeus Hagrid",
+"target": "Severus Snape",
+"weight": 30
+},
+{
+"source": "Horace Slughorn",
+"target": "Severus Snape",
+"weight": 29
+},
+{
+"source": "Draco Malfoy",
+"target": "Ginevra Weasley",
+"weight": 27
+},
+{
+"source": "Severus Snape",
+"target": "Tom Riddle",
+"weight": 20
+},
+{
+"source": "Albus Dumbledore",
+"target": "Ginevra Weasley",
+"weight": 18
+},
+{
+"source": "Hermione Granger",
+"target": "Tom Riddle",
+"weight": 14
+},
+{
+"source": "Draco Malfoy",
+"target": "Tom Riddle",
+"weight": 9
+},
+{
+"source": "Ginevra Weasley",
+"target": "Severus Snape",
+"weight": 7
+},
+{
+"source": "Ronald Weasley",
+"target": "Tom Riddle",
+"weight": 7
+},
+{
+"source": "Rubeus Hagrid",
+"target": "Tom Riddle",
+"weight": 6
+},
+{
+"source": "Ginevra Weasley",
+"target": "Tom Riddle",
+"weight": 4
+},
+{
+"source": "Ginevra Weasley",
+"target": "Rubeus Hagrid",
+"weight": 4
+},
+{
+"source": "Draco Malfoy",
+"target": "Rubeus Hagrid",
+"weight": 2
+}
+]
+}

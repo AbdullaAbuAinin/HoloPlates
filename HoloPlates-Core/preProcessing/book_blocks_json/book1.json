@@ -1,0 +1,271 @@
+{
+"nodes": [
+{
+"id": "1",
+"name": "Harry Potter",
+"community": 0,
+"inner_community": 0,
+"degree": 3726
+},
+{
+"id": "2",
+"name": "Ronald Weasley",
+"community": 0,
+"inner_community": 0,
+"degree": 1982
+},
+{
+"id": "3",
+"name": "Hermione Granger",
+"community": 0,
+"inner_community": 0,
+"degree": 1559
+},
+{
+"id": "4",
+"name": "Rubeus Hagrid",
+"community": 0,
+"inner_community": 0,
+"degree": 1052
+},
+{
+"id": "5",
+"name": "Severus Snape",
+"community": 1,
+"inner_community": 1,
+"degree": 594
+},
+{
+"id": "6",
+"name": "Albus Dumbledore",
+"community": 1,
+"inner_community": 0,
+"degree": 466
+},
+{
+"id": "7",
+"name": "Draco Malfoy",
+"community": 4,
+"inner_community": 2,
+"degree": 428
+},
+{
+"id": "8",
+"name": "Neville Longbottom",
+"community": 0,
+"inner_community": 2,
+"degree": 316
+},
+{
+"id": "9",
+"name": "Quirinus Quirrell",
+"community": 1,
+"inner_community": 1,
+"degree": 312
+},
+{
+"id": "10",
+"name": "Vernon Dursley",
+"community": 10,
+"inner_community": 0,
+"degree": 265
+}
+],
+"links": [
+{
+"source": "Harry Potter",
+"target": "Ronald Weasley",
+"weight": 809
+},
+{
+"source": "Harry Potter",
+"target": "Hermione Granger",
+"weight": 587
+},
+{
+"source": "Harry Potter",
+"target": "Rubeus Hagrid",
+"weight": 469
+},
+{
+"source": "Hermione Granger",
+"target": "Ronald Weasley",
+"weight": 449
+},
+{
+"source": "Harry Potter",
+"target": "Severus Snape",
+"weight": 210
+},
+{
+"source": "Albus Dumbledore",
+"target": "Harry Potter",
+"weight": 196
+},
+{
+"source": "Harry Potter",
+"target": "Quirinus Quirrell",
+"weight": 157
+},
+{
+"source": "Hermione Granger",
+"target": "Rubeus Hagrid",
+"weight": 150
+},
+{
+"source": "Ronald Weasley",
+"target": "Rubeus Hagrid",
+"weight": 118
+},
+{
+"source": "Draco Malfoy",
+"target": "Harry Potter",
+"weight": 117
+},
+{
+"source": "Harry Potter",
+"target": "Vernon Dursley",
+"weight": 111
+},
+{
+"source": "Harry Potter",
+"target": "Neville Longbottom",
+"weight": 92
+},
+{
+"source": "Ronald Weasley",
+"target": "Severus Snape",
+"weight": 79
+},
+{
+"source": "Hermione Granger",
+"target": "Severus Snape",
+"weight": 75
+},
+{
+"source": "Quirinus Quirrell",
+"target": "Severus Snape",
+"weight": 73
+},
+{
+"source": "Draco Malfoy",
+"target": "Ronald Weasley",
+"weight": 60
+},
+{
+"source": "Hermione Granger",
+"target": "Neville Longbottom",
+"weight": 52
+},
+{
+"source": "Neville Longbottom",
+"target": "Ronald Weasley",
+"weight": 40
+},
+{
+"source": "Draco Malfoy",
+"target": "Hermione Granger",
+"weight": 38
+},
+{
+"source": "Draco Malfoy",
+"target": "Rubeus Hagrid",
+"weight": 35
+},
+{
+"source": "Albus Dumbledore",
+"target": "Rubeus Hagrid",
+"weight": 35
+},
+{
+"source": "Albus Dumbledore",
+"target": "Hermione Granger",
+"weight": 33
+},
+{
+"source": "Neville Longbottom",
+"target": "Severus Snape",
+"weight": 31
+},
+{
+"source": "Albus Dumbledore",
+"target": "Ronald Weasley",
+"weight": 28
+},
+{
+"source": "Draco Malfoy",
+"target": "Neville Longbottom",
+"weight": 27
+},
+{
+"source": "Rubeus Hagrid",
+"target": "Severus Snape",
+"weight": 24
+},
+{
+"source": "Hermione Granger",
+"target": "Quirinus Quirrell",
+"weight": 16
+},
+{
+"source": "Albus Dumbledore",
+"target": "Quirinus Quirrell",
+"weight": 15
+},
+{
+"source": "Rubeus Hagrid",
+"target": "Vernon Dursley",
+"weight": 15
+},
+{
+"source": "Albus Dumbledore",
+"target": "Vernon Dursley",
+"weight": 13
+},
+{
+"source": "Quirinus Quirrell",
+"target": "Ronald Weasley",
+"weight": 12
+},
+{
+"source": "Albus Dumbledore",
+"target": "Severus Snape",
+"weight": 11
+},
+{
+"source": "Neville Longbottom",
+"target": "Rubeus Hagrid",
+"weight": 11
+},
+{
+"source": "Draco Malfoy",
+"target": "Severus Snape",
+"weight": 10
+},
+{
+"source": "Quirinus Quirrell",
+"target": "Rubeus Hagrid",
+"weight": 6
+},
+{
+"source": "Draco Malfoy",
+"target": "Quirinus Quirrell",
+"weight": 5
+},
+{
+"source": "Albus Dumbledore",
+"target": "Draco Malfoy",
+"weight": 3
+},
+{
+"source": "Albus Dumbledore",
+"target": "Neville Longbottom",
+"weight": 3
+},
+{
+"source": "Neville Longbottom",
+"target": "Quirinus Quirrell",
+"weight": 1
+}
+]
+}

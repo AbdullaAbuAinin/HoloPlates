@@ -1,0 +1,296 @@
+{
+"nodes": [
+{
+"id": "1",
+"name": "Harry Potter",
+"community": 0,
+"inner_community": 1,
+"degree": 4925
+},
+{
+"id": "2",
+"name": "Ronald Weasley",
+"community": 0,
+"inner_community": 1,
+"degree": 2926
+},
+{
+"id": "3",
+"name": "Hermione Granger",
+"community": 0,
+"inner_community": 1,
+"degree": 1556
+},
+{
+"id": "4",
+"name": "Gilderoy Lockhart",
+"community": 0,
+"inner_community": 1,
+"degree": 744
+},
+{
+"id": "5",
+"name": "Fred Weasley",
+"community": 2,
+"inner_community": 2,
+"degree": 507
+},
+{
+"id": "6",
+"name": "George Weasley",
+"community": 2,
+"inner_community": 2,
+"degree": 486
+},
+{
+"id": "7",
+"name": "Ginevra Weasley",
+"community": 0,
+"inner_community": 0,
+"degree": 479
+},
+{
+"id": "8",
+"name": "Rubeus Hagrid",
+"community": 0,
+"inner_community": 1,
+"degree": 417
+},
+{
+"id": "9",
+"name": "Draco Malfoy",
+"community": 4,
+"inner_community": 1,
+"degree": 375
+},
+{
+"id": "10",
+"name": "Tom Riddle",
+"community": 1,
+"inner_community": 0,
+"degree": 368
+}
+],
+"links": [
+{
+"source": "Harry Potter",
+"target": "Ronald Weasley",
+"weight": 1305
+},
+{
+"source": "Harry Potter",
+"target": "Hermione Granger",
+"weight": 615
+},
+{
+"source": "Hermione Granger",
+"target": "Ronald Weasley",
+"weight": 493
+},
+{
+"source": "Gilderoy Lockhart",
+"target": "Harry Potter",
+"weight": 303
+},
+{
+"source": "Harry Potter",
+"target": "Tom Riddle",
+"weight": 217
+},
+{
+"source": "Harry Potter",
+"target": "Rubeus Hagrid",
+"weight": 180
+},
+{
+"source": "Ginevra Weasley",
+"target": "Harry Potter",
+"weight": 159
+},
+{
+"source": "Fred Weasley",
+"target": "George Weasley",
+"weight": 146
+},
+{
+"source": "Draco Malfoy",
+"target": "Harry Potter",
+"weight": 140
+},
+{
+"source": "Fred Weasley",
+"target": "Harry Potter",
+"weight": 133
+},
+{
+"source": "Gilderoy Lockhart",
+"target": "Ronald Weasley",
+"weight": 129
+},
+{
+"source": "George Weasley",
+"target": "Harry Potter",
+"weight": 124
+},
+{
+"source": "Fred Weasley",
+"target": "Ronald Weasley",
+"weight": 77
+},
+{
+"source": "Gilderoy Lockhart",
+"target": "Hermione Granger",
+"weight": 75
+},
+{
+"source": "Draco Malfoy",
+"target": "Ronald Weasley",
+"weight": 73
+},
+{
+"source": "George Weasley",
+"target": "Ronald Weasley",
+"weight": 71
+},
+{
+"source": "Ginevra Weasley",
+"target": "Ronald Weasley",
+"weight": 65
+},
+{
+"source": "Ronald Weasley",
+"target": "Rubeus Hagrid",
+"weight": 63
+},
+{
+"source": "Ginevra Weasley",
+"target": "Tom Riddle",
+"weight": 42
+},
+{
+"source": "Fred Weasley",
+"target": "Ginevra Weasley",
+"weight": 29
+},
+{
+"source": "Hermione Granger",
+"target": "Rubeus Hagrid",
+"weight": 28
+},
+{
+"source": "George Weasley",
+"target": "Ginevra Weasley",
+"weight": 26
+},
+{
+"source": "Gilderoy Lockhart",
+"target": "Ginevra Weasley",
+"weight": 24
+},
+{
+"source": "Draco Malfoy",
+"target": "Hermione Granger",
+"weight": 22
+},
+{
+"source": "George Weasley",
+"target": "Hermione Granger",
+"weight": 17
+},
+{
+"source": "Ronald Weasley",
+"target": "Tom Riddle",
+"weight": 16
+},
+{
+"source": "Ginevra Weasley",
+"target": "Hermione Granger",
+"weight": 16
+},
+{
+"source": "Gilderoy Lockhart",
+"target": "Rubeus Hagrid",
+"weight": 15
+},
+{
+"source": "Fred Weasley",
+"target": "Hermione Granger",
+"weight": 13
+},
+{
+"source": "Rubeus Hagrid",
+"target": "Tom Riddle",
+"weight": 10
+},
+{
+"source": "Hermione Granger",
+"target": "Tom Riddle",
+"weight": 9
+},
+{
+"source": "Draco Malfoy",
+"target": "Ginevra Weasley",
+"weight": 8
+},
+{
+"source": "Draco Malfoy",
+"target": "Gilderoy Lockhart",
+"weight": 8
+},
+{
+"source": "Fred Weasley",
+"target": "Gilderoy Lockhart",
+"weight": 7
+},
+{
+"source": "Draco Malfoy",
+"target": "Rubeus Hagrid",
+"weight": 7
+},
+{
+"source": "Draco Malfoy",
+"target": "George Weasley",
+"weight": 7
+},
+{
+"source": "Draco Malfoy",
+"target": "Tom Riddle",
+"weight": 5
+},
+{
+"source": "Draco Malfoy",
+"target": "Fred Weasley",
+"weight": 4
+},
+{
+"source": "Fred Weasley",
+"target": "Rubeus Hagrid",
+"weight": 2
+},
+{
+"source": "George Weasley",
+"target": "Gilderoy Lockhart",
+"weight": 2
+},
+{
+"source": "Gilderoy Lockhart",
+"target": "Tom Riddle",
+"weight": 1
+},
+{
+"source": "Fred Weasley",
+"target": "Tom Riddle",
+"weight": 1
+},
+{
+"source": "George Weasley",
+"target": "Rubeus Hagrid",
+"weight": 1
+},
+{
+"source": "George Weasley",
+"target": "Tom Riddle",
+"weight": 1
+}
+]
+}

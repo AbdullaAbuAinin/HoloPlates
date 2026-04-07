@@ -1,0 +1,291 @@
+{
+"nodes": [
+{
+"id": "1",
+"name": "Harry Potter",
+"community": 0,
+"inner_community": 0,
+"degree": 13703
+},
+{
+"id": "2",
+"name": "Hermione Granger",
+"community": 0,
+"inner_community": 0,
+"degree": 5463
+},
+{
+"id": "3",
+"name": "Ronald Weasley",
+"community": 0,
+"inner_community": 0,
+"degree": 5396
+},
+{
+"id": "4",
+"name": "Dolores Umbridge",
+"community": 3,
+"inner_community": 0,
+"degree": 1907
+},
+{
+"id": "5",
+"name": "Sirius Black",
+"community": 1,
+"inner_community": 0,
+"degree": 1842
+},
+{
+"id": "6",
+"name": "Albus Dumbledore",
+"community": 1,
+"inner_community": 0,
+"degree": 1772
+},
+{
+"id": "7",
+"name": "Fred Weasley",
+"community": 2,
+"inner_community": 1,
+"degree": 1467
+},
+{
+"id": "8",
+"name": "George Weasley",
+"community": 2,
+"inner_community": 1,
+"degree": 1451
+},
+{
+"id": "9",
+"name": "Rubeus Hagrid",
+"community": 0,
+"inner_community": 0,
+"degree": 1187
+},
+{
+"id": "10",
+"name": "Ginevra Weasley",
+"community": 0,
+"inner_community": 1,
+"degree": 1133
+}
+],
+"links": [
+{
+"source": "Harry Potter",
+"target": "Ronald Weasley",
+"weight": 2002
+},
+{
+"source": "Harry Potter",
+"target": "Hermione Granger",
+"weight": 1977
+},
+{
+"source": "Hermione Granger",
+"target": "Ronald Weasley",
+"weight": 1205
+},
+{
+"source": "Harry Potter",
+"target": "Sirius Black",
+"weight": 743
+},
+{
+"source": "Dolores Umbridge",
+"target": "Harry Potter",
+"weight": 738
+},
+{
+"source": "Albus Dumbledore",
+"target": "Harry Potter",
+"weight": 712
+},
+{
+"source": "Fred Weasley",
+"target": "George Weasley",
+"weight": 486
+},
+{
+"source": "Harry Potter",
+"target": "Rubeus Hagrid",
+"weight": 408
+},
+{
+"source": "George Weasley",
+"target": "Harry Potter",
+"weight": 281
+},
+{
+"source": "Hermione Granger",
+"target": "Rubeus Hagrid",
+"weight": 257
+},
+{
+"source": "Fred Weasley",
+"target": "Harry Potter",
+"weight": 226
+},
+{
+"source": "Ginevra Weasley",
+"target": "Harry Potter",
+"weight": 216
+},
+{
+"source": "Ginevra Weasley",
+"target": "Ronald Weasley",
+"weight": 209
+},
+{
+"source": "Dolores Umbridge",
+"target": "Hermione Granger",
+"weight": 207
+},
+{
+"source": "Fred Weasley",
+"target": "Ronald Weasley",
+"weight": 189
+},
+{
+"source": "Ginevra Weasley",
+"target": "Hermione Granger",
+"weight": 180
+},
+{
+"source": "Ronald Weasley",
+"target": "Rubeus Hagrid",
+"weight": 155
+},
+{
+"source": "George Weasley",
+"target": "Ronald Weasley",
+"weight": 147
+},
+{
+"source": "Hermione Granger",
+"target": "Sirius Black",
+"weight": 137
+},
+{
+"source": "Fred Weasley",
+"target": "Hermione Granger",
+"weight": 124
+},
+{
+"source": "Albus Dumbledore",
+"target": "Sirius Black",
+"weight": 94
+},
+{
+"source": "George Weasley",
+"target": "Hermione Granger",
+"weight": 94
+},
+{
+"source": "Ronald Weasley",
+"target": "Sirius Black",
+"weight": 90
+},
+{
+"source": "Dolores Umbridge",
+"target": "Ronald Weasley",
+"weight": 83
+},
+{
+"source": "Albus Dumbledore",
+"target": "Dolores Umbridge",
+"weight": 74
+},
+{
+"source": "Dolores Umbridge",
+"target": "Rubeus Hagrid",
+"weight": 66
+},
+{
+"source": "George Weasley",
+"target": "Ginevra Weasley",
+"weight": 66
+},
+{
+"source": "Fred Weasley",
+"target": "Ginevra Weasley",
+"weight": 63
+},
+{
+"source": "Albus Dumbledore",
+"target": "Ronald Weasley",
+"weight": 63
+},
+{
+"source": "Albus Dumbledore",
+"target": "Hermione Granger",
+"weight": 62
+},
+{
+"source": "Dolores Umbridge",
+"target": "Sirius Black",
+"weight": 35
+},
+{
+"source": "Dolores Umbridge",
+"target": "George Weasley",
+"weight": 32
+},
+{
+"source": "Dolores Umbridge",
+"target": "Fred Weasley",
+"weight": 32
+},
+{
+"source": "Albus Dumbledore",
+"target": "Rubeus Hagrid",
+"weight": 30
+},
+{
+"source": "Fred Weasley",
+"target": "Sirius Black",
+"weight": 18
+},
+{
+"source": "Dolores Umbridge",
+"target": "Ginevra Weasley",
+"weight": 17
+},
+{
+"source": "Ginevra Weasley",
+"target": "Sirius Black",
+"weight": 15
+},
+{
+"source": "George Weasley",
+"target": "Sirius Black",
+"weight": 13
+},
+{
+"source": "Rubeus Hagrid",
+"target": "Sirius Black",
+"weight": 11
+},
+{
+"source": "Albus Dumbledore",
+"target": "Ginevra Weasley",
+"weight": 7
+},
+{
+"source": "Albus Dumbledore",
+"target": "George Weasley",
+"weight": 5
+},
+{
+"source": "Ginevra Weasley",
+"target": "Rubeus Hagrid",
+"weight": 4
+},
+{
+"source": "Albus Dumbledore",
+"target": "Fred Weasley",
+"weight": 3
+}
+]
+}

@@ -1,0 +1,36 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "label": "Alpha",
+      "color": "#FF0000"
+    },
+    {
+      "id": "2",
+      "label": "Beta",
+      "color": "#FF0000"
+    },
+    {
+      "id": "3",
+      "label": "Gamma",
+      "color": "#FF0000"
+    }
+  ],
+  "links": [
+    {
+      "source": "Alpha",
+      "target": "Beta",
+      "weight": 100
+    },
+    {
+      "source": "Alpha",
+      "target": "Gamma",
+      "weight": 50
+    },
+    {
+      "source": "Gamma",
+      "target": "Beta",
+      "weight": 1
+    }
+  ]
+}

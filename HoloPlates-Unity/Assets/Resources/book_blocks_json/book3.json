@@ -1,0 +1,301 @@
+{
+"nodes": [
+{
+"id": "1",
+"name": "Harry Potter",
+"community": 0,
+"inner_community": 0,
+"degree": 5932
+},
+{
+"id": "2",
+"name": "Ronald Weasley",
+"community": 0,
+"inner_community": 0,
+"degree": 3340
+},
+{
+"id": "3",
+"name": "Hermione Granger",
+"community": 0,
+"inner_community": 0,
+"degree": 3149
+},
+{
+"id": "4",
+"name": "Sirius Black",
+"community": 1,
+"inner_community": 1,
+"degree": 1273
+},
+{
+"id": "5",
+"name": "Remus Lupin",
+"community": 1,
+"inner_community": 1,
+"degree": 1199
+},
+{
+"id": "6",
+"name": "Severus Snape",
+"community": 1,
+"inner_community": 1,
+"degree": 842
+},
+{
+"id": "7",
+"name": "Rubeus Hagrid",
+"community": 0,
+"inner_community": 0,
+"degree": 757
+},
+{
+"id": "8",
+"name": "Godric Gryffindor",
+"community": 4,
+"inner_community": 0,
+"degree": 697
+},
+{
+"id": "9",
+"name": "Draco Malfoy",
+"community": 4,
+"inner_community": 0,
+"degree": 579
+},
+{
+"id": "10",
+"name": "Peter Pettigrew",
+"community": 1,
+"inner_community": 1,
+"degree": 560
+}
+],
+"links": [
+{
+"source": "Harry Potter",
+"target": "Ronald Weasley",
+"weight": 1175
+},
+{
+"source": "Harry Potter",
+"target": "Hermione Granger",
+"weight": 1163
+},
+{
+"source": "Hermione Granger",
+"target": "Ronald Weasley",
+"weight": 939
+},
+{
+"source": "Harry Potter",
+"target": "Remus Lupin",
+"weight": 395
+},
+{
+"source": "Harry Potter",
+"target": "Sirius Black",
+"weight": 370
+},
+{
+"source": "Harry Potter",
+"target": "Severus Snape",
+"weight": 285
+},
+{
+"source": "Harry Potter",
+"target": "Rubeus Hagrid",
+"weight": 253
+},
+{
+"source": "Draco Malfoy",
+"target": "Harry Potter",
+"weight": 185
+},
+{
+"source": "Hermione Granger",
+"target": "Rubeus Hagrid",
+"weight": 183
+},
+{
+"source": "Godric Gryffindor",
+"target": "Harry Potter",
+"weight": 165
+},
+{
+"source": "Ronald Weasley",
+"target": "Rubeus Hagrid",
+"weight": 154
+},
+{
+"source": "Ronald Weasley",
+"target": "Sirius Black",
+"weight": 133
+},
+{
+"source": "Remus Lupin",
+"target": "Severus Snape",
+"weight": 130
+},
+{
+"source": "Remus Lupin",
+"target": "Sirius Black",
+"weight": 130
+},
+{
+"source": "Peter Pettigrew",
+"target": "Sirius Black",
+"weight": 127
+},
+{
+"source": "Peter Pettigrew",
+"target": "Remus Lupin",
+"weight": 124
+},
+{
+"source": "Harry Potter",
+"target": "Peter Pettigrew",
+"weight": 117
+},
+{
+"source": "Remus Lupin",
+"target": "Ronald Weasley",
+"weight": 107
+},
+{
+"source": "Severus Snape",
+"target": "Sirius Black",
+"weight": 105
+},
+{
+"source": "Hermione Granger",
+"target": "Sirius Black",
+"weight": 105
+},
+{
+"source": "Hermione Granger",
+"target": "Remus Lupin",
+"weight": 100
+},
+{
+"source": "Draco Malfoy",
+"target": "Ronald Weasley",
+"weight": 100
+},
+{
+"source": "Ronald Weasley",
+"target": "Severus Snape",
+"weight": 71
+},
+{
+"source": "Hermione Granger",
+"target": "Severus Snape",
+"weight": 68
+},
+{
+"source": "Peter Pettigrew",
+"target": "Ronald Weasley",
+"weight": 63
+},
+{
+"source": "Godric Gryffindor",
+"target": "Ronald Weasley",
+"weight": 59
+},
+{
+"source": "Godric Gryffindor",
+"target": "Hermione Granger",
+"weight": 42
+},
+{
+"source": "Draco Malfoy",
+"target": "Severus Snape",
+"weight": 32
+},
+{
+"source": "Draco Malfoy",
+"target": "Hermione Granger",
+"weight": 31
+},
+{
+"source": "Draco Malfoy",
+"target": "Rubeus Hagrid",
+"weight": 23
+},
+{
+"source": "Hermione Granger",
+"target": "Peter Pettigrew",
+"weight": 19
+},
+{
+"source": "Draco Malfoy",
+"target": "Godric Gryffindor",
+"weight": 16
+},
+{
+"source": "Peter Pettigrew",
+"target": "Severus Snape",
+"weight": 14
+},
+{
+"source": "Rubeus Hagrid",
+"target": "Sirius Black",
+"weight": 13
+},
+{
+"source": "Godric Gryffindor",
+"target": "Remus Lupin",
+"weight": 10
+},
+{
+"source": "Draco Malfoy",
+"target": "Sirius Black",
+"weight": 10
+},
+{
+"source": "Draco Malfoy",
+"target": "Remus Lupin",
+"weight": 8
+},
+{
+"source": "Godric Gryffindor",
+"target": "Severus Snape",
+"weight": 8
+},
+{
+"source": "Godric Gryffindor",
+"target": "Sirius Black",
+"weight": 6
+},
+{
+"source": "Godric Gryffindor",
+"target": "Rubeus Hagrid",
+"weight": 6
+},
+{
+"source": "Remus Lupin",
+"target": "Rubeus Hagrid",
+"weight": 5
+},
+{
+"source": "Godric Gryffindor",
+"target": "Peter Pettigrew",
+"weight": 4
+},
+{
+"source": "Rubeus Hagrid",
+"target": "Severus Snape",
+"weight": 4
+},
+{
+"source": "Draco Malfoy",
+"target": "Peter Pettigrew",
+"weight": 2
+},
+{
+"source": "Peter Pettigrew",
+"target": "Rubeus Hagrid",
+"weight": 2
+}
+]
+}

@@ -1,0 +1,301 @@
+{
+"nodes": [
+{
+"id": "1",
+"name": "Harry Potter",
+"community": 0,
+"inner_community": 1,
+"degree": 10019
+},
+{
+"id": "2",
+"name": "Ronald Weasley",
+"community": 0,
+"inner_community": 1,
+"degree": 5173
+},
+{
+"id": "3",
+"name": "Hermione Granger",
+"community": 0,
+"inner_community": 1,
+"degree": 3959
+},
+{
+"id": "4",
+"name": "Albus Dumbledore",
+"community": 1,
+"inner_community": 0,
+"degree": 1830
+},
+{
+"id": "5",
+"name": "Bartemius Crouch Senior",
+"community": 1,
+"inner_community": 0,
+"degree": 1169
+},
+{
+"id": "6",
+"name": "Rubeus Hagrid",
+"community": 0,
+"inner_community": 1,
+"degree": 1149
+},
+{
+"id": "7",
+"name": "Alastor Moody",
+"community": 1,
+"inner_community": 0,
+"degree": 1100
+},
+{
+"id": "8",
+"name": "Fred Weasley",
+"community": 2,
+"inner_community": 2,
+"degree": 978
+},
+{
+"id": "9",
+"name": "Cedric Diggory",
+"community": 0,
+"inner_community": 1,
+"degree": 890
+},
+{
+"id": "10",
+"name": "George Weasley",
+"community": 2,
+"inner_community": 2,
+"degree": 853
+}
+],
+"links": [
+{
+"source": "Harry Potter",
+"target": "Ronald Weasley",
+"weight": 1904
+},
+{
+"source": "Harry Potter",
+"target": "Hermione Granger",
+"weight": 1306
+},
+{
+"source": "Hermione Granger",
+"target": "Ronald Weasley",
+"weight": 1229
+},
+{
+"source": "Albus Dumbledore",
+"target": "Harry Potter",
+"weight": 663
+},
+{
+"source": "Cedric Diggory",
+"target": "Harry Potter",
+"weight": 474
+},
+{
+"source": "Alastor Moody",
+"target": "Harry Potter",
+"weight": 413
+},
+{
+"source": "Harry Potter",
+"target": "Rubeus Hagrid",
+"weight": 403
+},
+{
+"source": "Fred Weasley",
+"target": "George Weasley",
+"weight": 329
+},
+{
+"source": "Bartemius Crouch Senior",
+"target": "Harry Potter",
+"weight": 261
+},
+{
+"source": "Fred Weasley",
+"target": "Ronald Weasley",
+"weight": 169
+},
+{
+"source": "Fred Weasley",
+"target": "Harry Potter",
+"weight": 165
+},
+{
+"source": "George Weasley",
+"target": "Ronald Weasley",
+"weight": 140
+},
+{
+"source": "George Weasley",
+"target": "Harry Potter",
+"weight": 140
+},
+{
+"source": "Hermione Granger",
+"target": "Rubeus Hagrid",
+"weight": 136
+},
+{
+"source": "Ronald Weasley",
+"target": "Rubeus Hagrid",
+"weight": 136
+},
+{
+"source": "Alastor Moody",
+"target": "Albus Dumbledore",
+"weight": 116
+},
+{
+"source": "Albus Dumbledore",
+"target": "Bartemius Crouch Senior",
+"weight": 105
+},
+{
+"source": "Bartemius Crouch Senior",
+"target": "Ronald Weasley",
+"weight": 89
+},
+{
+"source": "Albus Dumbledore",
+"target": "Rubeus Hagrid",
+"weight": 86
+},
+{
+"source": "Bartemius Crouch Senior",
+"target": "Hermione Granger",
+"weight": 80
+},
+{
+"source": "Alastor Moody",
+"target": "Bartemius Crouch Senior",
+"weight": 69
+},
+{
+"source": "Fred Weasley",
+"target": "Hermione Granger",
+"weight": 62
+},
+{
+"source": "Albus Dumbledore",
+"target": "Ronald Weasley",
+"weight": 58
+},
+{
+"source": "George Weasley",
+"target": "Hermione Granger",
+"weight": 53
+},
+{
+"source": "Albus Dumbledore",
+"target": "Hermione Granger",
+"weight": 50
+},
+{
+"source": "Alastor Moody",
+"target": "Hermione Granger",
+"weight": 48
+},
+{
+"source": "Alastor Moody",
+"target": "Rubeus Hagrid",
+"weight": 47
+},
+{
+"source": "Alastor Moody",
+"target": "Ronald Weasley",
+"weight": 46
+},
+{
+"source": "Albus Dumbledore",
+"target": "Cedric Diggory",
+"weight": 46
+},
+{
+"source": "Cedric Diggory",
+"target": "Ronald Weasley",
+"weight": 32
+},
+{
+"source": "Cedric Diggory",
+"target": "Hermione Granger",
+"weight": 21
+},
+{
+"source": "Albus Dumbledore",
+"target": "Fred Weasley",
+"weight": 18
+},
+{
+"source": "Alastor Moody",
+"target": "Cedric Diggory",
+"weight": 16
+},
+{
+"source": "Albus Dumbledore",
+"target": "George Weasley",
+"weight": 11
+},
+{
+"source": "Cedric Diggory",
+"target": "George Weasley",
+"weight": 9
+},
+{
+"source": "Alastor Moody",
+"target": "Fred Weasley",
+"weight": 8
+},
+{
+"source": "Cedric Diggory",
+"target": "Rubeus Hagrid",
+"weight": 7
+},
+{
+"source": "Bartemius Crouch Senior",
+"target": "Fred Weasley",
+"weight": 5
+},
+{
+"source": "Cedric Diggory",
+"target": "Fred Weasley",
+"weight": 4
+},
+{
+"source": "Bartemius Crouch Senior",
+"target": "Cedric Diggory",
+"weight": 4
+},
+{
+"source": "Bartemius Crouch Senior",
+"target": "Rubeus Hagrid",
+"weight": 4
+},
+{
+"source": "Bartemius Crouch Senior",
+"target": "George Weasley",
+"weight": 3
+},
+{
+"source": "Alastor Moody",
+"target": "George Weasley",
+"weight": 3
+},
+{
+"source": "Fred Weasley",
+"target": "Rubeus Hagrid",
+"weight": 1
+},
+{
+"source": "George Weasley",
+"target": "Rubeus Hagrid",
+"weight": 1
+}
+]
+}

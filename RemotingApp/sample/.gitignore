@@ -1,0 +1,7 @@
+bin/*
+
+SamplePlayer.dir/*
+
+Generated Files/*
+
+.vs/*

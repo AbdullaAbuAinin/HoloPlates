@@ -1,0 +1,55 @@
+{
+    "nodes": [
+        {
+            "label": "A",
+            "id": "1",
+            "group": "",
+            "depth": 0,
+            "isFixed": false,
+            "fixedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "neighboursIds": []
+        },
+        {
+            "label": "B",
+            "id": "2",
+            "group": "",
+            "depth": 0,
+            "isFixed": false,
+            "fixedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "neighboursIds": []
+        },
+        {
+            "label": "C",
+            "id": "3",
+            "group": "",
+            "depth": 0,
+            "isFixed": false,
+            "fixedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "neighboursIds": []
+        }
+    ],
+    "links": [
+        {
+            "source": "A",
+            "target": "B",
+            "value": "1"
+        },
+        {
+            "source": "B",
+            "target": "C",
+            "value": "1"
+        }
+    ]
+}

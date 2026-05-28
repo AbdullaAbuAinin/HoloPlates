@@ -435,8 +435,6 @@ MonoBehaviour:
   selected: 0
   materials:
   - {fileID: 2100000, guid: 7b80481be4e71a442a0e1c5090284ab4, type: 2}
-  - {fileID: 2100000, guid: 28ad5c54d2e5a204c8dbbf3b3714c17d, type: 2}
-  - {fileID: 2100000, guid: 893eee229ba574b4e91435cf69335e9b, type: 2}
 --- !u!23 &58885688171498098
 MeshRenderer:
   m_ObjectHideFlags: 0

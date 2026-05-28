@@ -39,22 +39,22 @@ public class NodeHandler : MonoBehaviour
         var cameraContainer = GameObject.FindWithTag("MainCamera").transform;
         parent = transform.parent;
 
-        //var fingers = FindObjectsOfType<Transform>()        // active only
-        //    .Where(t => t.name == "IndexTip PokeInteractor")
-        //    .Select(t => t.gameObject)
-        //    .ToArray();
+        var fingers = FindObjectsOfType<Transform>()        // active only
+            .Where(t => t.name == "IndexTip PokeInteractor")
+            .Select(t => t.gameObject)
+            .ToArray();
 
-        //if (fingers[0].transform.parent.gameObject.name.Contains("Right"))
-        //{
-        //    IndexTipRight = fingers[0].transform;
-        //    IndexTipLeft = fingers[1].transform;
+        if (fingers[0].transform.parent.gameObject.name.Contains("Right"))
+        {
+            IndexTipRight = fingers[0].transform;
+            IndexTipLeft = fingers[1].transform;
 
-        //}
-        //else
-        //{
-        //    IndexTipRight = fingers[1].transform;
-        //    IndexTipLeft = fingers[0].transform;
-        //}
+        }
+        else
+        {
+            IndexTipRight = fingers[1].transform;
+            IndexTipLeft = fingers[0].transform;
+        }
 
         var manipulator = GetComponent<ObjectManipulator>();
         if (manipulator == null) return;

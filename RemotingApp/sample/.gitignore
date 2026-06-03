@@ -5,3 +5,5 @@ SamplePlayer.dir/*
 Generated Files/*
 
 .vs/*
+
+packages/*

@@ -126,6 +126,7 @@ def process_payload(data):
     matrix_bytes = data[jpeg_end:jpeg_end + 16 * 8]
     matrix_flat = struct.unpack("<16d", matrix_bytes)
 
+    #print(matrix_flat)
     jpeg_array = np.frombuffer(jpeg_bytes, dtype=np.uint8)
     frame = cv2.imdecode(jpeg_array, cv2.IMREAD_COLOR)
 

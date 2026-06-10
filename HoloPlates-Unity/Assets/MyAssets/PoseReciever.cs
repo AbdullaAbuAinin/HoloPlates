@@ -93,7 +93,7 @@ namespace Unity.XR.CoreUtils
         }
 
         // -------------------------------------------------------------------
-        //  Networking — runs entirely on a background / thread-pool thread
+        //  Networking ï¿½ runs entirely on a background / thread-pool thread
         // -------------------------------------------------------------------
 
         private async Task ConnectOnBackground(string uri, CancellationToken token)
@@ -168,7 +168,7 @@ namespace Unity.XR.CoreUtils
                     using var reader = new StreamReader(ms, Encoding.UTF8);
                     string message = reader.ReadToEnd();
 
-                    // Parse on background thread — thread-safe, no Unity API calls
+                    // Parse on background thread ï¿½ thread-safe, no Unity API calls
                     PoseData data = null;
                     try
                     {
@@ -282,7 +282,7 @@ namespace Unity.XR.CoreUtils
         }
 
         // -------------------------------------------------------------------
-        //  Main-thread Update — drains the queue and applies poses
+        //  Main-thread Update ï¿½ drains the queue and applies poses
         // -------------------------------------------------------------------
 
         private void Update()
@@ -343,20 +343,14 @@ namespace Unity.XR.CoreUtils
                 alligned = true;
             }
 
-            Matrix4x4 cameraMatrix = recordingCam.cameraToWorldMatrix;
+            // using recordingCam CameraToWorldMatrix with smoothing 
+            var cameraToWorldUnity = recordingCam.cameraToWorldMatrix;
 
             TransformUnityCamera = ArUcoUtils.GetTransformInUnityCamera(
                 new Vector3(data.tvec[0], data.tvec[1], data.tvec[2]),
                 ArUcoUtils.RotationQuatFromRodrigues(
                     new Vector3(data.rvec[0], data.rvec[1], data.rvec[2]))
             );
-
-            var cameraToWorldUnity = cameraMatrix;
-            if (data.cameraMatrix != null && data.cameraMatrix.Length >= 16)
-            {
-                cameraMatrix = ToMatrix4x4(data.cameraMatrix);
-                cameraToWorldUnity = GetViewToUnityTransform(cameraMatrix);
-            }
 
             var transformUnityWorld = cameraToWorldUnity * TransformUnityCamera;
 
@@ -515,6 +509,7 @@ namespace Unity.XR.CoreUtils
         private Matrix4x4 GetViewToUnityTransform(Matrix4x4 cameraToUnity)
         {
             var viewToCamera = Matrix4x4.identity;
+            //var viewToCamera = Camera.main.worldToCameraMatrix;
 
             var viewToUnityWinRT = viewToCamera * cameraToUnity;
             var viewToUnity = Matrix4x4.Transpose(viewToUnityWinRT);

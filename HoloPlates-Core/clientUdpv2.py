@@ -30,7 +30,7 @@ aruco_dict = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_50)
 parameters = cv2.aruco.DetectorParameters()
 
 markerLength = 0.05  # 5 cm
-
+matrix_flat = []
 def rotationMatrixToEulerAngles(R):
     sy = math.sqrt(R[0, 0] * R[0, 0] + R[1, 0] * R[1, 0])
     singular = sy < 1e-6
@@ -126,7 +126,6 @@ def process_payload(data):
     matrix_bytes = data[jpeg_end:jpeg_end + 16 * 8]
     matrix_flat = struct.unpack("<16d", matrix_bytes)
 
-    #print(matrix_flat)
     jpeg_array = np.frombuffer(jpeg_bytes, dtype=np.uint8)
     frame = cv2.imdecode(jpeg_array, cv2.IMREAD_COLOR)
 
@@ -216,7 +215,6 @@ try:
         payload = try_assemble_frame(frame_id)
         if payload is not None:
             process_payload(payload)
-
         # Periodic cleanup
         gc_pending_frames()
 

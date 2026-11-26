@@ -9,6 +9,7 @@ public class DiagramManager : MonoBehaviour
 {
     [SerializeField] private GameObject ArucoPrefab;
     [SerializeField] private GameObject forceDiagramPrefab;
+    [SerializeField] private GameObject theParent;
     private PoseReciever poseReciever;
 
     GameObject[] arucos;
@@ -28,6 +29,10 @@ public class DiagramManager : MonoBehaviour
         for (int i = 0; i < files.Length; i++)
         {
             GameObject ArucoGo = Instantiate(ArucoPrefab);
+            if(theParent != null)
+            {
+                ArucoGo.transform.SetParent(theParent.transform, false);
+            }
             arucos[i] = ArucoGo;
             GameObject ForceGo = Instantiate(forceDiagramPrefab);
             ForceGo.GetComponent<DiagramHandler>().fileName = files[i].name;

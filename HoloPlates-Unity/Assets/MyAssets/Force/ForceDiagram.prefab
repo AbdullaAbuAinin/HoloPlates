@@ -420,7 +420,7 @@ MonoBehaviour:
   minWeight: 0
   maxWidthSize: 0.005
   minWidthSize: 0.0005
-  nodePrefab: {fileID: 7130584826898167722, guid: 217e2599ce9ddca4c9dcbc0bc45873d4, type: 3}
+  nodePrefab: {fileID: 7130584826898167722, guid: 026f07983d4193a449b5246fa84258a8, type: 3}
   linkPrefab: {fileID: 806824043936773787, guid: 0d16b53afc568f047b4a43bfec503fd1, type: 3}
   matrix: {fileID: 0}
   filter: 0

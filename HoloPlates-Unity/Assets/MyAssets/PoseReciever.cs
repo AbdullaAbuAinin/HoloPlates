@@ -381,6 +381,14 @@ namespace Unity.XR.CoreUtils
             if (aruco == null)
                 return;
 
+            // A plate merged by voice stays merged while its marker is still visible ("split" voice command restores it)
+            if (!aruco.activeSelf)
+            {
+                var handler = aruco.GetComponent<ArucoHandler>();
+                if (handler != null && handler.keepMerged)
+                    return;
+            }
+
             onTop = aruco;
 
             // If this object had previously been merged/disabled, restore it on main thread.
@@ -399,8 +407,12 @@ namespace Unity.XR.CoreUtils
                 OnReceived(rawMessage);
         }
 
-        private void RestoreMergedAruco(GameObject aruco)
+        public void RestoreMergedAruco(GameObject aruco)
         {
+            var restoredHandler = aruco.GetComponent<ArucoHandler>();
+            if (restoredHandler != null)
+                restoredHandler.keepMerged = false;
+
             Transform parent = aruco.transform.parent;
             if (parent == null)
             {

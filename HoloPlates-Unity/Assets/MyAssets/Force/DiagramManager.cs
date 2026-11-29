@@ -41,6 +41,7 @@ public class DiagramManager : MonoBehaviour
             ArucoGo.GetComponent<ArucoHandler>().id = i;
             ArucoGo.GetComponent<ArucoHandler>().poseReciever = GetComponent<PoseReciever>();
             string rawName = files[i].name;  // book1
+            ArucoGo.GetComponent<ArucoHandler>().layerName = rawName;
             string displayName = Regex.Replace(rawName, @"([a-zA-Z]+)(\d+)$", "$1 $2");
 
             displayName = char.ToUpper(displayName[0]) + displayName.Substring(1);

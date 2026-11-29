@@ -592,4 +592,31 @@ public class DiagramHandler : MonoBehaviour // tobe diagram handler
             this.filter = false;
     }
 
+    // ---- Edge filter by character (voice: "show only Hermione's edges") ----
+
+    public bool HasNode(string nodeName) => nameToNode.ContainsKey(nodeName);
+
+    /// <summary>Hides every link that does not touch the given node. Returns false if this layer has no such node.</summary>
+    public bool ShowOnlyEdgesOf(string nodeName)
+    {
+        if (!nameToNode.ContainsKey(nodeName)) return false;
+
+        foreach (var link in linkList)
+        {
+            if (link == null) continue;
+            bool touches = link.sourceNode != null && link.sourceNode.name == nodeName
+                        || link.targetNode != null && link.targetNode.name == nodeName;
+            link.gameObject.SetActive(touches);
+        }
+        return true;
+    }
+
+    public void ShowAllEdges()
+    {
+        foreach (var link in linkList)
+        {
+            if (link != null) link.gameObject.SetActive(true);
+        }
+    }
+
 }

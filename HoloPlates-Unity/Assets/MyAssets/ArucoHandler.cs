@@ -25,11 +25,38 @@ public class ArucoHandler : MonoBehaviour
 
     public Image CanvasDiagram;
 
+    // When false, plates only get links between them through voice commands (see VoiceCommands)
+    public static bool linkOnProximity = true;
+
+    // Proximity links (centre-to-centre distance, metres). Two plates get linked when closer than linkDistance and
+    // stay linked until they are further apart than unlinkDistance, so tracking jitter does not make links flicker.
+    public static float linkDistance = 0.12f;
+    public static float unlinkDistance = 0.15f;
+
+    // Only adjacent plates are linked: a pair A-C is skipped when some plate B sits between them, i.e. B is closer
+    // to both A and C than they are to each other. An existing link is only dropped once B is clearly between them
+    // (by this factor), so three plates at nearly equal distances do not flicker.
+    private const float keepLinkBetweenFactor = 0.9f;
+
+    // Active plates, and the last frame the proximity links were updated (done once per frame for all plates)
+    private static readonly List<ArucoHandler> activePlates = new();
+    private static int lastLinkUpdateFrame = -1;
+
+    // Name of the JSON file this plate was loaded from, e.g. "book4" (set by DiagramManager)
+    public string layerName;
+
+    // Set on a plate that was merged away by voice: PoseReciever then keeps it merged even while its marker
+    // is still visible, until a "split" voice command restores it
+    public bool keepMerged;
+
     // Current nearby books
     private readonly HashSet<ArucoHandler> nearby = new();
 
     // Lines created for each neighbor pair
     private readonly Dictionary<ArucoHandler, List<GameObject>> pairLines = new();
+
+    // The two diagrams each pair's lines were built between
+    private readonly Dictionary<ArucoHandler, (DiagramHandler mine, DiagramHandler theirs)> pairDiagrams = new();
 
     // Current merge candidate
     private ArucoHandler mergeCandidate = null;
@@ -60,18 +87,21 @@ public class ArucoHandler : MonoBehaviour
         var otherHandler = other.GetComponent<ArucoHandler>();
         if (nearby.Contains(otherHandler)) return;
 
+        // Links are made in UpdateProximityLinks; the trigger only tracks merge candidates
         nearby.Add(otherHandler);
-
-        if (IsOwnerForPair(otherHandler))
-        {
-            CreatePairLines(otherHandler);
-        }
 
         UpdateMergeCandidate();
     }
 
+    private void OnEnable()
+    {
+        if (!activePlates.Contains(this)) activePlates.Add(this);
+    }
+
     private void OnDisable()
     {
+        activePlates.Remove(this);
+
         // Clean up all pair lines we own
         var keys = new List<ArucoHandler>(pairLines.Keys);
         foreach (var other in keys)
@@ -94,6 +124,12 @@ public class ArucoHandler : MonoBehaviour
             }
         }
 
+        // Voice-made links are not tracked in 'nearby', so also ask every other plate to drop lines to us
+        foreach (var other in FindObjectsByType<ArucoHandler>(FindObjectsSortMode.None))
+        {
+            if (other != this) other.RemovePairLines(this);
+        }
+
         nearby.Clear();
         mergeCandidate = null;
         merging = false;
@@ -105,16 +141,6 @@ public class ArucoHandler : MonoBehaviour
 
         var otherHandler = other.GetComponent<ArucoHandler>();
         if (!nearby.Remove(otherHandler)) return;
-
-        if (IsOwnerForPair(otherHandler))
-        {
-            RemovePairLines(otherHandler);
-        }
-        else
-        {
-            // other object owns this pair, let it remove its lines
-            otherHandler.RemovePairLines(this);
-        }
 
         if (mergeCandidate == otherHandler)
         {
@@ -205,11 +231,6 @@ public class ArucoHandler : MonoBehaviour
 
             if (other == null) continue;
 
-            if (IsOwnerForPair(other))
-                RemovePairLines(other);
-            else
-                other.RemovePairLines(this);
-
             if (mergeCandidate == other)
             {
                 mergeCandidate = null;
@@ -248,15 +269,120 @@ public class ArucoHandler : MonoBehaviour
         // Re-add neighbor that was removed by cleanup but never left the trigger
         nearby.Add(otherHandler);
 
-        if (IsOwnerForPair(otherHandler))
-        {
-            CreatePairLines(otherHandler);
-        }
-
         UpdateMergeCandidate();
     }
 
-    private void CreatePairLines(ArucoHandler other)
+    private void LateUpdate()
+    {
+        // Runs after PoseReciever has moved the plates; the first plate to get here does it for all of them
+        if (lastLinkUpdateFrame == Time.frameCount) return;
+        lastLinkUpdateFrame = Time.frameCount;
+        UpdateProximityLinks();
+    }
+
+    // A plate takes part in proximity links while it is shown as a force diagram (switchView disables the
+    // collider in matrix view, which used to end its links through OnTriggerExit)
+    private bool CanLink()
+    {
+        if (!isActiveAndEnabled || forceDiagram == null) return false;
+        var box = GetComponent<BoxCollider>();
+        return box == null || box.enabled;
+    }
+
+    /// <summary>
+    /// Links each pair of plates that are close together and adjacent (no other plate between them), and removes
+    /// links between pairs that are not any more. Distances are computed directly, not from trigger events, which
+    /// were missed or fired for plates further down a stack.
+    /// </summary>
+    private static void UpdateProximityLinks()
+    {
+        if (!linkOnProximity) return; // voice-only mode: VoiceCommands owns the links
+
+        var plates = new List<ArucoHandler>();
+        foreach (var p in activePlates)
+        {
+            if (p != null && p.CanLink()) plates.Add(p);
+        }
+
+        // Owners also drop links to plates that cannot link any more (matrix view, hidden, destroyed)
+        foreach (var owner in activePlates)
+        {
+            if (owner == null) continue;
+            foreach (var other in new List<ArucoHandler>(owner.pairLines.Keys))
+            {
+                if (other == null || !plates.Contains(other) || !plates.Contains(owner))
+                    owner.RemovePairLines(other);
+            }
+        }
+
+        int n = plates.Count;
+        for (int i = 0; i < n; i++)
+        {
+            for (int j = i + 1; j < n; j++)
+            {
+                var owner = plates[i].id < plates[j].id ? plates[i] : plates[j];
+                var other = owner == plates[i] ? plates[j] : plates[i];
+                if (owner.id == other.id) continue;
+
+                bool linked = owner.HasPairLines(other);
+                float d = Vector3.Distance(owner.transform.position, other.transform.position);
+
+                bool shouldLink = d < (linked ? unlinkDistance : linkDistance);
+                if (shouldLink)
+                {
+                    float between = linked ? d * keepLinkBetweenFactor : d;
+                    for (int k = 0; k < n; k++)
+                    {
+                        var mid = plates[k];
+                        if (mid == owner || mid == other) continue;
+                        float dA = Vector3.Distance(owner.transform.position, mid.transform.position);
+                        float dB = Vector3.Distance(other.transform.position, mid.transform.position);
+                        if (Mathf.Max(dA, dB) < between)
+                        {
+                            shouldLink = false;
+                            break;
+                        }
+                    }
+                }
+
+                if (shouldLink && linked && owner.PairLinesStale(other))
+                {
+                    owner.RemovePairLines(other);
+                    linked = false;
+                }
+
+                if (shouldLink && !linked) owner.CreatePairLines(other);
+                else if (!shouldLink && linked) owner.RemovePairLines(other);
+            }
+        }
+    }
+
+    public bool HasPairLines(ArucoHandler other) => other != null && pairLines.ContainsKey(other);
+
+    // Lines that need rebuilding: none were made (the diagrams had no nodes yet), one was destroyed,
+    // or either plate switched diagram since (a merge or split replaces forceDiagram)
+    private bool PairLinesStale(ArucoHandler other)
+    {
+        if (!pairLines.TryGetValue(other, out var lines)) return false;
+        if (!pairDiagrams.TryGetValue(other, out var diagrams)) return true;
+        if (diagrams.mine != forceDiagram || diagrams.theirs != other.forceDiagram) return true;
+        if (lines.Count == 0) return true;
+        foreach (var line in lines)
+        {
+            if (line == null) return true;
+        }
+        return false;
+    }
+
+    public void RemoveAllPairLines()
+    {
+        foreach (var other in new List<ArucoHandler>(pairLines.Keys))
+        {
+            RemovePairLines(other);
+        }
+    }
+
+    public void CreatePairLines(ArucoHandler other)
     {
         if (other == null) return;
         if (pairLines.ContainsKey(other)) return;
@@ -282,6 +408,7 @@ public class ArucoHandler : MonoBehaviour
         }
 
         pairLines[other] = created;
+        pairDiagrams[other] = (forceDiagram, other.forceDiagram);
     }
 
     public void RemovePairLines(ArucoHandler other)
@@ -295,6 +422,19 @@ public class ArucoHandler : MonoBehaviour
         }
 
         pairLines.Remove(other);
+        pairDiagrams.Remove(other);
+    }
+
+    /// <summary>
+    /// Merges two plates without moving them (used by voice). The plate with the lower id keeps the merged layer;
+    /// the other one is hidden and stays merged until it is restored with PoseReciever.RestoreMergedAruco.
+    /// </summary>
+    public static void MergeWithoutMoving(ArucoHandler a, ArucoHandler b)
+    {
+        var owner = a.id < b.id ? a : b;
+        var other = owner == a ? b : a;
+        other.keepMerged = true;
+        owner.TryMergeWith(other);
     }
 
     private void TryMergeWith(ArucoHandler other)
